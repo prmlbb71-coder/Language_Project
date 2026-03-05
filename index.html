@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bangladesh History | Language Movement</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>The Language Movement</h1>
+        <p>Honoring the Legacy of February 21, 1952</p>
+    </header>
+
+    <main>
+        <!-- Historical Context -->
+        <article id="introduction">
+            <h2>Historical Context</h2>
+            <p>Bangladesh, formerly East Pakistan, has a heritage defined by the struggle for cultural identity. The 1952 Language Movement served as the catalyst for national autonomy, protesting the imposition of Urdu as the sole official language over the Bengali-speaking majority.</p>
+        </article>
+
+        <!-- Key Milestones -->
+        <section id="timeline">
+            <h2>Timeline of Events</h2>
+            <dl>
+                <dt>1947</dt> <dd>Formation of Pakistan.</dd>
+                <dt>1948</dt> <dd>Urdu declared the exclusive state language.</dd>
+                <dt>1952</dt> <dd>Student-led protests culminate in Dhaka.</dd>
+                <dt>1956</dt> <dd>Bengali officially recognized as a state language.</dd>
+            </dl>
+        </section>
+
+        <!-- The Sacrifice -->
+        <section id="february-21">
+            <h2>February 21: The Day of Sacrifice</h2>
+            <p>Defying a government-imposed curfew, students from the University of Dhaka marched for linguistic recognition. Police intervention resulted in the deaths of several protesters, an event now commemorated globally as International Mother Language Day.</p>
+        </section>        <!-- Martyr Profiles -->
+        <section id="martyrs">
+            <h2>Language Martyrs</h2>
+            <div class="grid-container">
+                <article class="profile-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDySfNCkx8Yi0t2HyjWJbXncIUe79KXgknOQ&s" alt="Abul Barkat">
+                    <h3>Abul Barkat</h3>
+                    <p>A student leader fatally shot while marching toward the Secretariat on February 21.</p>
+                </article>
+
+                <article class="profile-card">
+                    <img src="https://thewritersclub.files.wordpress.com/2010/02/abdul-jabbar.gif" alt="Abdul Jabbar">
+                    <h3>Abdul Jabbar</h3>
+                    <p>A dedicated protester whose sacrifice became a symbol of the grassroots struggle.</p>
+                </article>
+
+                <article class="profile-card">
+                    <img src="https://alchetron.com/cdn/rafiq-uddin-ahmed-4f2823b9-2f46-49d0-ae7f-d6f71197767-resize-750.jpeg" alt="Rafiq Uddin Ahmed">
+                    <h3>Rafiq Uddin Ahmed</h3>
+                    <p>Among the first to fall; his death galvanized the movement into a national uprising.</p>
+                </article>
+
+                <article class="profile-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVnpmcSKzrVCzWt3wyFNNoOj7LdriM18aSrA&s" alt="Abdus Salam">
+                    <h3>Abdus Salam</h3>
+                    <p>An activist who gave his life for the right to speak his mother tongue.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Visual Legacy -->
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <figure>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Shaheed_Minar.JPG" alt="Shaheed Minar Monument">
+                    <figcaption>
+                        <strong>Shaheed Minar:</strong> The central monument in Dhaka honoring the martyrs.
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8hXCJCfKFEoRU5lrwBFi2erX4jPnAvIWm6Q&s" alt="1952 Protest March">
+                    <figcaption>
+                        <strong>Historic Protest:</strong> Citizens demanding linguistic rights in 1952.
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Interactive Section -->
+        <section id="facts">
+            <h2>Quick Facts</h2>
+            <button id="factBtn">Discover a Fact</button>
+            <p id="factDisplay"></p>
+        </section>    </main>
+
+    <footer>
+        <p>&copy; 2026 Pial Roy. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const facts = [
+            "UNESCO declared February 21 as International Mother Language Day in 1999.",
+            "The Language Movement was the first step toward the independence of Bangladesh in 1971.",
+            "The Shaheed Minar was first built overnight on February 23, 1952."
+        ];
+
+        document.getElementById('factBtn').addEventListener('click', () => {            const randomFact = facts[Math.floor(Math.random() * facts.length)];
+            document.getElementById('factDisplay').textContent = randomFact;
+        });
+    </script>
+</body>
+</html>
